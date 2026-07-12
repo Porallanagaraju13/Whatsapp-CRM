@@ -2,7 +2,7 @@
 
 ## Goal
 
-Unify WA CRM around one professional visual system, improve interaction motion without harming accessibility or performance, find and fix concrete build/runtime defects, and leave the application passing its production verification suite.
+Unify Connect CRM around one professional visual system, improve interaction motion without harming accessibility or performance, find and fix concrete build/runtime defects, and leave the application passing its production verification suite.
 
 ## Work plan
 

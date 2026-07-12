@@ -18,7 +18,7 @@ export type ThemeId = (typeof THEME_IDS)[number];
 
 export const DEFAULT_THEME: ThemeId = "emerald";
 
-export const STORAGE_KEY = "wacrm.theme";
+export const STORAGE_KEY = "connectcrm.theme";
 
 /**
  * MODE — the light/dark dimension, orthogonal to the accent theme.
@@ -38,7 +38,7 @@ export type Mode = (typeof MODES)[number];
 
 export const DEFAULT_MODE: Mode = "dark";
 
-export const MODE_STORAGE_KEY = "wacrm.mode";
+export const MODE_STORAGE_KEY = "connectcrm.mode";
 
 export function isMode(value: unknown): value is Mode {
   return (
@@ -62,8 +62,8 @@ export interface ThemeMeta {
 export const THEMES: ReadonlyArray<ThemeMeta> = [
   {
     id: "emerald",
-    name: "WA CRM Emerald",
-    tagline: "The unified WA CRM brand accent.",
+    name: "Connect CRM Emerald",
+    tagline: "The unified Connect CRM brand accent.",
     swatch: "oklch(0.69 0.17 158)",
   },
 ];

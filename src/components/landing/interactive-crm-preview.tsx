@@ -30,7 +30,7 @@ export function InteractiveCrmPreview() {
     setTimeout(() => {
       setIsSimulating(false);
       setTestResponse(
-        "Yes! Because wacrm is 100% self-hosted on your own Supabase & Node.js instance, there are zero per-seat SaaS fees. You can invite unlimited teammates.",
+        "Yes! Because connectcrm is 100% self-hosted on your own Supabase & Node.js instance, there are zero per-seat SaaS fees. You can invite unlimited teammates.",
       );
     }, 600);
   };
@@ -46,7 +46,7 @@ export function InteractiveCrmPreview() {
             <div className="size-3 rounded-full bg-emerald-500/80" />
           </div>
           <span className="ml-2 rounded-full border border-border bg-muted/60 px-2.5 py-0.5 text-xs font-mono text-muted-foreground">
-            wacrm.local/dashboard
+            connectcrm.local/dashboard
           </span>
         </div>
         <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
@@ -135,7 +135,7 @@ export function InteractiveCrmPreview() {
                     <span className="text-xs text-muted-foreground">12:42</span>
                   </div>
                   <p className="mt-1 truncate text-xs text-muted-foreground">
-                    Can we host wacrm on our own AWS cluster?
+                    Can we host connectcrm on our own AWS cluster?
                   </p>
                   <div className="mt-2 flex items-center gap-1.5">
                     <span className="rounded bg-primary/20 px-1.5 py-0.5 text-[10px] font-medium text-primary">
@@ -206,7 +206,7 @@ export function InteractiveCrmPreview() {
               <div className="my-4 space-y-3">
                 <div className="flex flex-col items-start">
                   <div className="max-w-md rounded-2xl rounded-tl-none border border-border/60 bg-card p-3 text-sm text-foreground shadow-sm">
-                    Hi Alex! We’re evaluating WhatsApp CRM platforms for our 25-person sales team. Can we host wacrm on our own AWS or Hostinger server without paying per-seat SaaS licenses?
+                    Hi Alex! We’re evaluating WhatsApp CRM platforms for our 25-person sales team. Can we host connectcrm on our own AWS or Hostinger server without paying per-seat SaaS licenses?
                   </div>
                   <span className="mt-1 text-[10px] text-muted-foreground">
                     12:42 PM • WhatsApp Inbound
@@ -216,7 +216,7 @@ export function InteractiveCrmPreview() {
                 {aiDraftSent ? (
                   <div className="flex flex-col items-end">
                     <div className="max-w-md rounded-2xl rounded-tr-none bg-primary p-3 text-sm text-primary-foreground shadow-md">
-                      Hi Sarah! Exactly right — wacrm is 100% self-hosted on your own Node.js & Supabase instance. There are zero per-seat SaaS licenses or monthly markup fees. You can invite your entire 25-person sales team immediately!
+                      Hi Sarah! Exactly right — connectcrm is 100% self-hosted on your own Node.js & Supabase instance. There are zero per-seat SaaS licenses or monthly markup fees. You can invite your entire 25-person sales team immediately!
                     </div>
                     <span className="mt-1 flex items-center gap-1 text-[10px] text-muted-foreground">
                       12:43 PM • Sent via WhatsApp <CheckCheck className="size-3 text-emerald-500" />
@@ -234,7 +234,7 @@ export function InteractiveCrmPreview() {
                       </span>
                     </div>
                     <p className="mt-2 text-sm text-foreground">
-                      Hi Sarah! Exactly right — wacrm is 100% self-hosted on your own Node.js & Supabase instance. There are zero per-seat SaaS licenses or monthly markup fees. You can invite your entire 25-person sales team immediately!
+                      Hi Sarah! Exactly right — connectcrm is 100% self-hosted on your own Node.js & Supabase instance. There are zero per-seat SaaS licenses or monthly markup fees. You can invite your entire 25-person sales team immediately!
                     </p>
                     <div className="mt-3 flex items-center justify-end gap-2">
                       <button

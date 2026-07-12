@@ -33,8 +33,8 @@ export async function generateOpenRouter(args: ProviderArgs): Promise<ProviderRe
       headers: {
         Authorization: `Bearer ${apiKey}`,
         'Content-Type': 'application/json',
-        'HTTP-Referer': process.env.NEXT_PUBLIC_SITE_URL || 'https://wacrm.local',
-        'X-Title': 'WA CRM Self-Hosted',
+        'HTTP-Referer': process.env.NEXT_PUBLIC_SITE_URL || 'https://connectcrm.local',
+        'X-Title': 'Connect CRM Self-Hosted',
       },
       body: JSON.stringify({
         model,

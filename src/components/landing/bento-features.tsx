@@ -50,7 +50,7 @@ export function BentoFeatures() {
               Supabase + PostgreSQL + Realtime WebSockets
             </h3>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Own your data completely. wacrm runs on top of your self-hosted or managed Supabase Postgres instance with Row-Level Security (RLS) policies, pgvector embeddings, and real-time WebSocket subscriptions.
+              Own your data completely. connectcrm runs on top of your self-hosted or managed Supabase Postgres instance with Row-Level Security (RLS) policies, pgvector embeddings, and real-time WebSocket subscriptions.
             </p>
 
             <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">

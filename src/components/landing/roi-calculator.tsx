@@ -36,10 +36,10 @@ export function RoiCalculator() {
             Interactive ROI & TCO Calculator
           </div>
           <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl">
-            Calculate Your Annual Savings with Self-Hosted wacrm
+            Calculate Your Annual Savings with Self-Hosted connectcrm
           </h2>
           <p className="mt-3 text-base text-muted-foreground sm:text-lg">
-            SaaS CRMs charge per-seat fees that punish your team for growing. Compare your current spend with a self-hosted, zero per-seat wacrm deployment.
+            SaaS CRMs charge per-seat fees that punish your team for growing. Compare your current spend with a self-hosted, zero per-seat connectcrm deployment.
           </p>
         </div>
 
@@ -142,7 +142,7 @@ export function RoiCalculator() {
               <div className="flex items-start gap-3">
                 <Server className="mt-0.5 size-5 shrink-0 text-primary" />
                 <div className="text-xs text-muted-foreground">
-                  <strong className="text-foreground">Self-Hosted Infrastructure:</strong> wacrm runs efficiently on your own Supabase project + a $20/month VPS (AWS, Hetzner, DigitalOcean, or Coolify). Zero per-agent seat tax.
+                  <strong className="text-foreground">Self-Hosted Infrastructure:</strong> connectcrm runs efficiently on your own Supabase project + a $20/month VPS (AWS, Hetzner, DigitalOcean, or Coolify). Zero per-agent seat tax.
                 </div>
               </div>
             </div>
@@ -175,7 +175,7 @@ export function RoiCalculator() {
 
                 <div className="rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-4">
                   <span className="text-xs font-semibold text-emerald-500">
-                    wacrm Self-Hosted Annual
+                    connectcrm Self-Hosted Annual
                   </span>
                   <div className="mt-1 text-2xl font-extrabold text-foreground">
                     ${annualSelfHostCost.toLocaleString()}

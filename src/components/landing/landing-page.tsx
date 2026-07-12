@@ -18,10 +18,10 @@ import { RoiCalculator } from "./roi-calculator";
 const FAQS = [
   {
     q: "Why choose a self-hosted WhatsApp CRM instead of SaaS?",
-    a: "SaaS CRMs charge recurring per-agent seat licenses ($49–$99/month per person) that penalize your team for growing. Plus, your sensitive customer WhatsApp conversations are stored on third-party cloud servers. With self-hosted wacrm, you pay $0 per seat, invite unlimited agents, and maintain 100% data residency inside your own PostgreSQL database.",
+    a: "SaaS CRMs charge recurring per-agent seat licenses ($49–$99/month per person) that penalize your team for growing. Plus, your sensitive customer WhatsApp conversations are stored on third-party cloud servers. With self-hosted connectcrm, you pay $0 per seat, invite unlimited agents, and maintain 100% data residency inside your own PostgreSQL database.",
   },
   {
-    q: "How difficult is it to deploy wacrm on my own server?",
+    q: "How difficult is it to deploy connectcrm on my own server?",
     a: "Deploying takes less than 5 minutes. You can deploy using Docker Compose on any Linux VPS ($10–$20/month on AWS, Hetzner, or DigitalOcean), or connect it to your existing Supabase project. We provide a pre-built Docker container and environment template.",
   },
   {
@@ -29,12 +29,12 @@ const FAQS = [
     a: "Instead of paying marked-up AI credits to a SaaS provider, you input your own OpenAI, Anthropic (Claude), Google Gemini, or OpenRouter API key directly into your encrypted Postgres table. The AI indexes your FAQs and documentation in pgvector to draft accurate replies or auto-respond when confidence exceeds your threshold.",
   },
   {
-    q: "Does wacrm support the Meta WhatsApp Official Cloud API?",
-    a: "Yes! wacrm integrates natively with Meta's official WhatsApp Business Cloud API webhooks. You get official green-badge support, approved template messaging, interactive buttons, list messages, and reliable media handling.",
+    q: "Does connectcrm support the Meta WhatsApp Official Cloud API?",
+    a: "Yes! connectcrm integrates natively with Meta's official WhatsApp Business Cloud API webhooks. You get official green-badge support, approved template messaging, interactive buttons, list messages, and reliable media handling.",
   },
   {
     q: "Can multiple agents collaborate on the same WhatsApp number?",
-    a: "Absolutely. wacrm provides a real-time shared team inbox with live typing indicators, conversation assignments, internal team notes, and collision prevention so two agents never reply to the same customer simultaneously.",
+    a: "Absolutely. connectcrm provides a real-time shared team inbox with live typing indicators, conversation assignments, internal team notes, and collision prevention so two agents never reply to the same customer simultaneously.",
   },
 ];
 
@@ -53,7 +53,7 @@ export function LandingPage() {
             </div>
             <div className="flex items-center gap-2">
               <span className="text-lg font-black tracking-tight text-foreground">
-                wacrm
+                connectcrm
               </span>
               <span className="rounded-full border border-primary/30 bg-primary/10 px-2 py-0.5 text-[11px] font-bold text-primary">
                 Self-Hosted 2.0
@@ -219,11 +219,11 @@ export function LandingPage() {
               </ul>
             </div>
 
-            {/* wacrm Self-Hosted Card */}
+            {/* connectcrm Self-Hosted Card */}
             <div className="rounded-3xl border border-primary bg-gradient-to-br from-card via-card to-primary/10 p-6 shadow-xl sm:p-8">
               <div className="flex items-center justify-between">
                 <span className="text-sm font-bold uppercase tracking-wider text-primary">
-                  Self-Hosted wacrm 2.0
+                  Self-Hosted connectcrm 2.0
                 </span>
                 <span className="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-500">
                   100% Sovereignty
@@ -312,7 +312,7 @@ export function LandingPage() {
               <div className="flex size-8 items-center justify-center rounded-xl bg-primary text-primary-foreground">
                 <MessageSquare className="size-4" />
               </div>
-              <span className="text-base font-bold text-foreground">wacrm</span>
+              <span className="text-base font-bold text-foreground">connectcrm</span>
               <span className="text-xs text-muted-foreground">
                 — Open & Self-Hostable WhatsApp CRM
               </span>
@@ -331,7 +331,7 @@ export function LandingPage() {
             </div>
           </div>
           <div className="mt-8 border-t border-border/40 pt-6 text-center text-xs text-muted-foreground">
-            © {new Date().getFullYear()} wacrm. Engineered with Next.js 16, Supabase, and Tailwind CSS.
+            © {new Date().getFullYear()} connectcrm. Engineered with Next.js 16, Supabase, and Tailwind CSS.
           </div>
         </div>
       </footer>
