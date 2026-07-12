@@ -1,0 +1,157 @@
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+⚠ Blocked cross-origin request to Next.js dev resource /_next/webpack-hmr from "127.0.0.1".
+Cross-origin access to Next.js dev resources is blocked by default for safety.
+
+To allow this host in development, add it to "allowedDevOrigins" in next.config.js and restart the dev server:
+
+// next.config.js
+module.exports = {
+  allowedDevOrigins: ['127.0.0.1'],
+}
+
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+[browser] Uncaught ReferenceError: navItems is not defined
+    at Sidebar (src/components/layout/sidebar.tsx:214:14)
+    at DashboardShellInner (src/app/(dashboard)/dashboard-shell.tsx:63:7)
+    at DashboardShell (src/app/(dashboard)/dashboard-shell.tsx:96:7)
+    at DashboardLayout (src\app\(dashboard)\layout.tsx:27:10)
+  212 |         <nav className="flex-1 overflow-y-auto px-3 py-4">
+  213 |           <ul className="flex flex-col gap-1">
+> 214 |             {navItems.map((item) => {
+      |              ^
+  215 |               const isActive =
+  216 |                 pathname === item.href ||
+  217 |                 (item.href !== "/dashboard" && pathname.startsWith(item.href));
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Uncaught ReferenceError: navItems is not defined
+    at Sidebar (src/components/layout/sidebar.tsx:250:14)
+    at DashboardShellInner (src/app/(dashboard)/dashboard-shell.tsx:63:7)
+    at DashboardShell (src/app/(dashboard)/dashboard-shell.tsx:96:7)
+    at DashboardLayout (src\app\(dashboard)\layout.tsx:27:10)
+  248 |         <nav className="flex-1 overflow-y-auto px-3 py-4">
+  249 |           <ul className="flex flex-col gap-1">
+> 250 |             {navItems.map((item) => {
+      |              ^
+  251 |               const isActive =
+  252 |                 pathname === item.href ||
+  253 |                 (item.href !== "/dashboard" && pathname.startsWith(item.href));
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <LoadingBoundary name="/" loading={null}>
+      <HTTPAccessFallbackBoundary notFound={<SegmentViewNode>} forbidden={undefined} unauthorized={undefined}>
+        <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<SegmentViewNode>} forbidden={undefined} ...>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/" tree={[...]} params={{}} cacheNode={{rsc:{...}, ...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="page.tsx">
+                  <SegmentTrieNode>
+                  <RootPage>
+                    <LandingPage>
+                      <div className="min-h-scre...">
+                        <header className="sticky top...">
+                          <div className="mx-auto fl...">
+                            <LinkComponent>
+                            <nav>
+                            <div className="flex items...">
+                              <ModeToggle className="rounded-xl...">
+                                <button
+                                  type="button"
+                                  onClick={function ThemeProvider.useCallback[toggleMode]}
++                                 aria-label="Switch to dark mode"
+-                                 aria-label="Switch to light mode"
++                                 title="Switch to dark mode"
+-                                 title="Switch to light mode"
+                                  className="flex h-10 w-10 items-center justify-center text-muted-foreground transiti..."
+                                >
+                                  <Sun className="h-5 w-5">
+                                    <svg
+                                      ref={null}
+                                      xmlns="http://www.w3.org/2000/svg"
+                                      width={24}
+                                      height={24}
+                                      viewBox="0 0 24 24"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      strokeWidth={2}
+                                      strokeLinecap="round"
+                                      strokeLinejoin="round"
++                                     className="lucide lucide-sun h-5 w-5"
+-                                     className="lucide lucide-moon h-5 w-5"
+                                      aria-hidden="true"
+                                    >
++                                     <circle cx="12" cy="12" r="4">
+-                                     <path
+-                                       d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.2..."
+-                                     >
+                                      ...
+                              ...
+                        ...
+                ...
+              ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at circle (<anonymous>)
+    at Array.map (<anonymous>)
+    at ModeToggle (src/components/layout/mode-toggle.tsx:38:9)
+    at LandingPage (src/components/landing/landing-page.tsx:82:13)
+    at RootPage (src\app\page.tsx:11:10)
+  36 |         <Moon className="h-5 w-5" />
+  37 |       ) : (
+> 38 |         <Sun className="h-5 w-5" />
+     |         ^
+  39 |       )}
+  40 |     </button>
+  41 |   );
+[browser] Uncaught ReferenceError: navItems is not defined
+    at Sidebar (src/components/layout/sidebar.tsx:256:14)
+    at DashboardShellInner (src/app/(dashboard)/dashboard-shell.tsx:63:7)
+    at DashboardShell (src/app/(dashboard)/dashboard-shell.tsx:96:7)
+    at DashboardLayout (src\app\(dashboard)\layout.tsx:27:10)
+  254 |         <nav className="flex-1 overflow-y-auto px-3 py-4">
+  255 |           <ul className="flex flex-col gap-1">
+> 256 |             {navItems.map((item) => {
+      |              ^
+  257 |               const isActive =
+  258 |                 pathname === item.href ||
+  259 |                 (item.href !== "/dashboard" && pathname.startsWith(item.href));
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Uncaught ReferenceError: navItems is not defined
+    at Sidebar (src/components/layout/sidebar.tsx:261:14)
+    at DashboardShellInner (src/app/(dashboard)/dashboard-shell.tsx:63:7)
+    at DashboardShell (src/app/(dashboard)/dashboard-shell.tsx:96:7)
+    at DashboardLayout (src\app\(dashboard)\layout.tsx:27:10)
+  259 |         <nav className="flex-1 overflow-y-auto px-3 py-4">
+  260 |           <ul className="flex flex-col gap-1">
+> 261 |             {navItems.map((item) => {
+      |              ^
+  262 |               const isActive =
+  263 |                 pathname === item.href ||
+  264 |                 (item.href !== "/dashboard" && pathname.startsWith(item.href));
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[browser] [PresenceHeartbeat] touch_presence failed: TypeError: Failed to fetch 
+    at PresenceHeartbeat.useEffect.beat (src/components/presence/presence-heartbeat.tsx:65:17)
+  63 |         // Non-fatal: presence is best-effort. Log once per failure so a
+  64 |         // misconfigured RPC is visible without spamming.
+> 65 |         console.error("[PresenceHeartbeat] touch_presence failed:", error.message);
+     |                 ^
+  66 |       }
+  67 |     };
+  68 | (src/components/presence/presence-heartbeat.tsx:65:17)
